@@ -19,8 +19,8 @@
 - Roofing contractor
 
 ## Guides
-- [home builder Longview TX: A Guide for Your New Build](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/home-builder-longview-tx/): Home builder Longview TX guidance for custom, spec and build-to-rent homes. Talk through your property and scope with KRL in Longview today.
 - [Custom Home Builder Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/custom-home-builder-longview-tx/): If you're looking for a custom home builder in Longview, TX, compare providers by what they will take responsibility for, how they communicate, and whether th
+- [home builder Longview TX: A Guide for Your New Build](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/home-builder-longview-tx/): Home builder Longview TX guidance for custom, spec and build-to-rent homes. Talk through your property and scope with KRL in Longview today.
 - [New Home Construction Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/new-home-construction-longview-tx/): For new home construction in Longview, TX, first confirm that a builder can work at your specific property and explain the proposed scope, allowances, schedul
 - [Custom Home Construction Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/custom-home-construction-longview-tx/): If you are asking about custom home construction in Longview, TX, start by confirming that the builder can take on your project location and can explain the
 - [Home Construction Contractor Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/home-construction-contractor-longview-tx/): If you're searching for a home construction contractor in Longview, TX, look for a provider who can explain the work, responsibilities, and next steps before
@@ -45,6 +45,7 @@
 - [Construction Company Rusk County](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/construction-company-rusk-county/): Choose a construction company in Rusk County for a clear project scope and practical next steps. Talk with KRL Construction & Development, LLC today.
 
 ## Newsroom
+- [East Texas Homeowners Get a KRL Guide to Setting a Custom Build Scope](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/news/2026-12-15-east-texas-homeowners-get-a-krl-guide-to-setting-a/): KRL Construction & Development published a guide for Longview area home planners, with companion video, podcast and audio versions. (2026-12-15)
 - [KRL Construction & Development Shares Residential Construction Guide for East Texas](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/news/2026-11-29-krl-construction-development-shares-residential/): KRL Construction & Development has released a residential construction guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-29)
 - [KRL Construction Shares Guide to Custom Home Building in Rusk County](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/news/2026-11-26-krl-construction-shares-guide-to-custom-home/): KRL Construction & Development published a guide for Rusk County readers exploring custom home building, with related video and audio releases. (2026-11-26)
 - [KRL Construction & Development Publishes Rusk County Luxury Home Guide](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/news/2026-11-24-krl-construction-development-publishes-rusk-county/): KRL Construction & Development has published a guide to custom luxury home building in Rusk County, with video and audio versions available online. (2026-11-24)
@@ -62,4 +63,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/news/rss.xml)
-- [Main resource site](https://krl-construction-rusk-county.localbusinesses1.chatgpt.site)
+- [Main resource site](https://krl-construction-rusk-county.localbusinesses1.chatgpt.site/news/2026-12-11-east-texas-homeowners-get-a-new-krl-guide-to-custom-building/)
