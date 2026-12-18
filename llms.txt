@@ -11,7 +11,6 @@
 ## Services
 - Custom home builder
 - Construction company
-- Service establishment
 - Fence contractor
 - General contractor
 - Painter
@@ -19,8 +18,8 @@
 - Roofing contractor
 
 ## Guides
-- [Custom Home Builder Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/custom-home-builder-longview-tx/): If you're looking for a custom home builder in Longview, TX, compare providers by what they will take responsibility for, how they communicate, and whether th
 - [home builder Longview TX: A Guide for Your New Build](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/home-builder-longview-tx/): Home builder Longview TX guidance for custom, spec and build-to-rent homes. Talk through your property and scope with KRL in Longview today.
+- [Custom Home Builder Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/custom-home-builder-longview-tx/): If you're looking for a custom home builder in Longview, TX, compare providers by what they will take responsibility for, how they communicate, and whether th
 - [New Home Construction Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/new-home-construction-longview-tx/): For new home construction in Longview, TX, first confirm that a builder can work at your specific property and explain the proposed scope, allowances, schedul
 - [Custom Home Construction Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/custom-home-construction-longview-tx/): If you are asking about custom home construction in Longview, TX, start by confirming that the builder can take on your project location and can explain the
 - [Home Construction Contractor Longview TX](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/home-construction-contractor-longview-tx/): If you're searching for a home construction contractor in Longview, TX, look for a provider who can explain the work, responsibilities, and next steps before
@@ -63,4 +62,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/krl-construction-and-development-llc-rusk-county/news/rss.xml)
-- [Main resource site](https://krl-construction-rusk-county.localbusinesses1.chatgpt.site/news/2026-12-11-east-texas-homeowners-get-a-new-krl-guide-to-custom-building/)
+- [Main resource site](https://krl-construction-rusk-county.localbusinesses1.chatgpt.site)
